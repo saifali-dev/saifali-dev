@@ -16,7 +16,3 @@ Nearly all of my work is in private client repositories, so there isn't much cod
 **Servers:** Linux, NGINX, Docker, server hardening, deployment pipelines
 
 [saifali.dev](https://saifali.dev) · [LinkedIn](https://www.linkedin.com/in/saifali-dev)
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=saifali-dev&theme=radical" alt="GitHub Streak">
-</p>
